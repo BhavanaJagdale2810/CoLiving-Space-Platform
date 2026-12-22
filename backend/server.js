@@ -25,7 +25,8 @@ const PORT = process.env.PORT || 5000;
 // Allowed frontend origins
 const allowedOrigins = [
   'http://localhost:5173',
-  'http://localhost:5174'
+  'http://localhost:5174',
+  'https://coliving-space-management.vercel.app'
 ];
 
 // Middleware
