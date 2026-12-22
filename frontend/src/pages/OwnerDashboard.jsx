@@ -2,10 +2,10 @@
 import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import './OwnerDashboard.css';
+import API_BASE_URL from '../config/api';
 
-const API = 'http://localhost:5000/api/properties';
-const BOOKING_API = 'http://localhost:5000/api/bookings';
-
+const API = `${API_BASE_URL}/properties`;
+const BOOKING_API = `${API_BASE_URL}/bookings`;
 const EMPTY_FORM = {
   propertyName: '',
   propertyType: 'Single Room',

@@ -2,8 +2,9 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import './TenantDashboard.css';
+import API_BASE_URL from '../config/api';
 
-const API = 'http://localhost:5000/api';
+const API = API_BASE_URL;
 
 function TenantDashboard() {
   const navigate = useNavigate();

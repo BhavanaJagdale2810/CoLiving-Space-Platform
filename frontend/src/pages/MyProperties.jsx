@@ -2,6 +2,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import './MyProperties.css';
+import API_BASE_URL from '../config/api';
 
 function MyProperties() {
   const [properties, setProperties] = useState([]);
@@ -13,7 +14,7 @@ function MyProperties() {
         const token = localStorage.getItem('userToken');
 
         const response = await fetch(
-          'http://localhost:5000/api/properties/my-properties',
+          `${API_BASE_URL}/properties/my-properties`,
           {
             headers: {
               Authorization: `Bearer ${token}`
