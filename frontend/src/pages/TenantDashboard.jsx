@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import './TenantDashboard.css';
 import API_BASE_URL from '../config/api';
-
+import getPropertyImageUrl from '../utils/propertyImage';
 const API = API_BASE_URL;
 
 function TenantDashboard() {
@@ -324,7 +324,7 @@ function TenantDashboard() {
     <article className="td-property-card" key={property._id}>
       <div className="td-property-image">
         {property.image ? (
-          <img src={property.image} alt={property.propertyName} />
+          <img src={getPropertyImageUrl(property.image)} alt={property.propertyName} />
         ) : (
           <div className="td-image-placeholder">
             <span>⌂</span>

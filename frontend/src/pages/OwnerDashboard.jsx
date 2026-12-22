@@ -1,4 +1,4 @@
-
+import getPropertyImageUrl from '../utils/propertyImage';
 import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import './OwnerDashboard.css';
@@ -470,7 +470,7 @@ function OwnerDashboard() {
                 {properties.map((property) => (
                   <article className="od-property-card" key={property._id}>
                     <div className="od-property-image">
-                      {property.image ? <img src={property.image} alt={property.propertyName} /> : <div className="od-image-placeholder"><span>⌂</span><small>PROPERTY IMAGE</small></div>}
+                     {property.image ? <img src={getPropertyImageUrl(property.image)} alt={property.propertyName} /> : <div className="od-image-placeholder"><span>⌂</span><small>PROPERTY IMAGE</small></div>}
                       <span className={`od-availability ${property.isAvailable && Number(property.availableBeds) > 0 ? 'available' : 'full'}`}>
                         {property.isAvailable && Number(property.availableBeds) > 0 ? 'Available' : 'Fully booked'}
                       </span>
