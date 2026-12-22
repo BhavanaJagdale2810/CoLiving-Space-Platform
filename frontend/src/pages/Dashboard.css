@@ -1,0 +1,838 @@
+
+/* =========================================
+   COMMON DASHBOARD STYLES
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+.dashboard-container {
+  min-height: 100vh;
+  padding: 30px;
+  background: #f5f6fb;
+  color: #252b3a;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 20px 28px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  margin-bottom: 25px;
+}
+
+.dashboard-header h1 {
+  margin: 0;
+  color: #6845b5;
+  font-size: 25px;
+}
+
+.dashboard-header button {
+  border: none;
+  background: #6845b5;
+  color: white;
+  padding: 11px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.dashboard-header button:hover {
+  background: #50328f;
+}
+
+.dashboard-welcome {
+  padding: 30px;
+  background: linear-gradient(120deg, #6845b5, #9874dc);
+  color: white;
+  border-radius: 16px;
+  margin-bottom: 25px;
+}
+
+.dashboard-welcome h2 {
+  margin-top: 0;
+}
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin: 25px 0;
+}
+
+.dashboard-card {
+  background: white;
+  padding: 25px;
+  border-radius: 13px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 7px 20px rgba(104, 69, 181, 0.13);
+}
+
+.dashboard-card h3 {
+  color: #6845b5;
+  margin-top: 0;
+}
+
+.dashboard-section {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  margin-top: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.dashboard-section h2 {
+  margin-top: 0;
+  color: #30294a;
+}
+
+.section-title {
+  color: #6845b5;
+  margin-bottom: 20px;
+}
+
+/* =========================================
+   PROPERTY GRID
+========================================= */
+
+.property-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.property-card {
+  background: #ffffff;
+  border: 1px solid #e8eaf0;
+  border-radius: 13px;
+  overflow: hidden;
+  transition: 0.2s;
+}
+
+.property-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 7px 20px rgba(0, 0, 0, 0.08);
+}
+
+.property-image {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  background: #eeeeF5;
+}
+
+.property-details {
+  padding: 18px;
+}
+
+.property-details h3 {
+  margin-top: 0;
+  color: #6845b5;
+}
+
+.property-details p {
+  color: #626978;
+  line-height: 1.6;
+}
+
+.property-details button {
+  width: 100%;
+  min-height: 43px;
+  margin-top: 10px;
+  background: #6845b5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.property-details button:hover {
+  background: #50328f;
+}
+
+/* =========================================
+   FORMS
+========================================= */
+
+.dashboard-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.dashboard-form input,
+.dashboard-form select,
+.dashboard-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d8dbe5;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+.dashboard-form input:focus,
+.dashboard-form select:focus,
+.dashboard-form textarea:focus {
+  border-color: #6845b5;
+  box-shadow: 0 0 0 3px rgba(104, 69, 181, 0.1);
+}
+
+.dashboard-form textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.dashboard-form button {
+  background: #6845b5;
+  color: white;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* =========================================
+   PROFILE
+========================================= */
+
+.profile-card {
+  background: white;
+  padding: 25px;
+  border-radius: 13px;
+  border: 1px solid #e8eaf0;
+}
+
+.profile-card p {
+  padding: 12px 0;
+  border-bottom: 1px solid #eeeeee;
+  color: #555c6a;
+}
+
+/* =========================================
+   TENANT DASHBOARD
+========================================= */
+
+.tenant-dashboard {
+  min-height: 100vh;
+  background: #f5f6fb;
+  padding: 28px;
+}
+
+.tenant-welcome {
+  padding: 30px;
+  border-radius: 15px;
+  color: white;
+  background: linear-gradient(120deg, #6845b5, #9874dc);
+  margin-bottom: 25px;
+}
+
+.tenant-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 22px 0;
+}
+
+.tenant-tabs button {
+  padding: 12px 20px;
+  border: 1px solid #ddd6ef;
+  border-radius: 8px;
+  background: white;
+  color: #6845b5;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.tenant-tabs button.active {
+  background: #6845b5;
+  color: white;
+}
+
+.booking-card {
+  background: white;
+  border: 1px solid #e8eaf0;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 18px;
+}
+
+.booking-card h3 {
+  color: #6845b5;
+}
+
+.booking-card p {
+  color: #606777;
+  line-height: 1.6;
+}
+
+.booking-card button {
+  padding: 10px 17px;
+  background: #6845b5;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.booking-status {
+  display: inline-block;
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status-pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.status-accepted {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status-rejected {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.status-cancelled {
+  background: #e2e3e5;
+  color: #383d41;
+}
+
+/* =========================================
+   OWNER DASHBOARD - HEADER & WELCOME
+========================================= */
+
+.owner-dashboard {
+  min-height: 100vh;
+  padding: 30px;
+  background: #f5f6fb;
+}
+
+.owner-welcome-block {
+  padding: 32px;
+  border-radius: 17px;
+  background: linear-gradient(120deg, #49317f, #8863cb);
+  color: white;
+  margin-bottom: 25px;
+}
+
+.owner-welcome-block h1 {
+  margin: 10px 0;
+  font-size: 29px;
+}
+
+.owner-welcome-block p {
+  margin-bottom: 0;
+  opacity: 0.9;
+}
+
+.owner-dashboard-tag {
+  display: inline-block;
+  padding: 7px 13px;
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* =========================================
+   OWNER DASHBOARD STATISTICS
+========================================= */
+
+.owner-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin: 24px 0 35px;
+}
+
+.owner-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 22px;
+  background: #ffffff;
+  border: 1px solid #e8eaf0;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+  transition: 0.2s;
+}
+
+.owner-stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 20px rgba(104, 69, 181, 0.1);
+}
+
+.owner-stat-card > span {
+  font-size: 30px;
+}
+
+.owner-stat-card small {
+  display: block;
+  color: #737987;
+  font-size: 13px;
+}
+
+.owner-stat-card h2 {
+  margin: 5px 0 0;
+  font-size: 27px;
+  color: #252b3a;
+}
+
+/* =========================================
+   OWNER SUMMARY & NAVIGATION
+========================================= */
+
+.owner-summary-panel {
+  background: white;
+  padding: 24px;
+  border-radius: 14px;
+  margin-bottom: 25px;
+  border: 1px solid #e8eaf0;
+}
+
+.owner-dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin: 25px 0;
+}
+
+.owner-dashboard-cards .dashboard-card {
+  border: 1px solid #e8eaf0;
+}
+
+.owner-dashboard-cards .dashboard-card h3 {
+  color: #6845b5;
+}
+
+/* =========================================
+   OWNER SECTION
+========================================= */
+
+.owner-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.owner-section-heading h2 {
+  margin: 0;
+  color: #30294a;
+}
+
+.owner-message {
+  padding: 13px 16px;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  font-weight: 600;
+  background: #f1effa;
+  color: #6845b5;
+}
+
+/* =========================================
+   OWNER PROPERTY FORM
+========================================= */
+
+.owner-property-form {
+  background: white;
+  padding: 26px;
+  border-radius: 14px;
+  border: 1px solid #e8eaf0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.owner-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.owner-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.owner-form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #414657;
+}
+
+.owner-form-group input,
+.owner-form-group select,
+.owner-form-group textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d8dbe5;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  background: white;
+}
+
+.owner-form-group input:focus,
+.owner-form-group select:focus,
+.owner-form-group textarea:focus {
+  border-color: #6845b5;
+  box-shadow: 0 0 0 3px rgba(104, 69, 181, 0.1);
+}
+
+.owner-form-group textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.owner-form-group.full-width {
+  grid-column: 1 / -1;
+}
+
+/* =========================================
+   OWNER BUTTONS
+========================================= */
+
+.owner-primary-btn,
+.owner-secondary-btn,
+.owner-danger-btn {
+  min-height: 43px;
+  padding: 11px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.owner-primary-btn {
+  background: #6845b5;
+  color: white;
+}
+
+.owner-primary-btn:hover {
+  background: #50328f;
+}
+
+.owner-secondary-btn {
+  background: #eee9f8;
+  color: #6845b5;
+}
+
+.owner-secondary-btn:hover {
+  background: #e1d7f3;
+}
+
+.owner-danger-btn {
+  background: #dc3545;
+  color: white;
+}
+
+.owner-danger-btn:hover {
+  background: #bd2130;
+}
+
+.owner-primary-btn:disabled,
+.owner-secondary-btn:disabled,
+.owner-danger-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =========================================
+   OWNER PROPERTY CARDS
+========================================= */
+
+.owner-property-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.owner-property-card {
+  background: white;
+  border: 1px solid #e8eaf0;
+  border-radius: 13px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+  transition: 0.2s;
+}
+
+.owner-property-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 20px rgba(0, 0, 0, 0.08);
+}
+
+.owner-property-card h3 {
+  margin-top: 0;
+  color: #6845b5;
+}
+
+.owner-property-card p {
+  color: #626978;
+  line-height: 1.6;
+}
+
+.owner-property-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.owner-property-title-row h3 {
+  margin: 0;
+}
+
+.owner-property-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.owner-property-actions button {
+  flex: 1;
+  min-width: 125px;
+}
+
+.owner-property-actions .owner-danger-btn {
+  background: #dc3545;
+  color: white;
+}
+
+.owner-property-actions .owner-secondary-btn {
+  background: #eee9f8;
+  color: #6845b5;
+}
+
+/* =========================================
+   OWNER ENQUIRIES / BOOKINGS
+========================================= */
+
+.owner-enquiry-card {
+  background: white;
+  border: 1px solid #e8eaf0;
+  border-radius: 13px;
+  padding: 22px;
+  margin-bottom: 18px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.owner-enquiry-card h3 {
+  color: #6845b5;
+  margin-top: 0;
+}
+
+.owner-enquiry-card p {
+  color: #626978;
+  line-height: 1.6;
+}
+
+.owner-status-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 15px 0;
+}
+
+.owner-status {
+  display: inline-block;
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.owner-status.pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.owner-status.accepted {
+  background: #d4edda;
+  color: #155724;
+}
+
+.owner-status.rejected {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.owner-status.cancelled {
+  background: #e2e3e5;
+  color: #383d41;
+}
+
+.owner-booking-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.owner-booking-actions button {
+  min-width: 120px;
+}
+
+.owner-booking-note {
+  margin-top: 15px;
+  padding: 11px;
+  border-radius: 8px;
+  background: #f3f4f6;
+  color: #424957;
+  font-weight: 600;
+}
+
+/* =========================================
+   OWNER PROFILE
+========================================= */
+
+.owner-profile-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 14px 0;
+  border-bottom: 1px solid #eeeeee;
+  color: #555c6a;
+}
+
+.owner-profile-line strong {
+  color: #30294a;
+}
+
+/* =========================================
+   EMPTY STATE
+========================================= */
+
+.owner-empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  background: white;
+  border: 1px dashed #d8d2e8;
+  border-radius: 13px;
+  color: #777;
+}
+
+.owner-empty-state h3 {
+  color: #6845b5;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+  .property-grid,
+  .owner-property-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .owner-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .owner-dashboard-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dashboard-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard-container,
+  .tenant-dashboard,
+  .owner-dashboard {
+    padding: 14px;
+  }
+
+  .dashboard-header {
+    padding: 16px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .dashboard-header h1 {
+    font-size: 21px;
+  }
+
+  .dashboard-cards,
+  .property-grid,
+  .owner-property-grid,
+  .owner-dashboard-cards,
+  .owner-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .owner-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .owner-form-group.full-width {
+    grid-column: auto;
+  }
+
+  .owner-welcome-block {
+    padding: 22px;
+  }
+
+  .owner-welcome-block h1 {
+    font-size: 23px;
+  }
+
+  .owner-property-actions {
+    flex-direction: column;
+  }
+
+  .owner-property-actions button {
+    width: 100%;
+  }
+
+  .owner-property-title-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .owner-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .owner-profile-line {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .tenant-tabs {
+    flex-direction: column;
+  }
+
+  .tenant-tabs button {
+    width: 100%;
+  }
+}
